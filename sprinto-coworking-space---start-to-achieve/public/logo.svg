@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 100" width="340" height="100">
+  <rect x="5" y="5" width="330" height="90" rx="45" fill="#6b21a8" stroke="#ffffff" stroke-width="4" />
+  <path d="M 10 50 A 40 40 0 0 1 200 15 L 300 15" fill="none" stroke="#facc15" stroke-width="12" stroke-linecap="round" />
+  <path d="M 50 85 L 280 85" fill="none" stroke="#f97316" stroke-width="8" stroke-linecap="round" />
+  <path d="M 230 25 C 290 10, 320 30, 310 50 C 300 70, 270 85, 230 75 C 200 65, 210 35, 240 25 Z" fill="#ffffff" stroke="#6b21a8" stroke-width="5" />
+  <polygon points="260,18 280,25 265,32" fill="#eab308" stroke="#1e1b4b" stroke-width="2" />
+  <polygon points="260,78 280,71 265,64" fill="#eab308" stroke="#1e1b4b" stroke-width="2" />
+  <text x="35" y="58" font-family="system-ui, -apple-system, sans-serif" font-weight="900" font-size="52" fill="#facc15" stroke="#1e1b4b" stroke-width="3">Sprint</text>
+  <text x="248" y="62" font-family="system-ui, -apple-system, sans-serif" font-weight="900" font-size="52" fill="#6b21a8" stroke="#ffffff" stroke-width="2">O</text>
+  <rect x="90" y="65" width="135" height="18" rx="9" fill="#581c87" stroke="#facc15" stroke-width="1.5" />
+  <text x="157" y="78" font-family="system-ui, -apple-system, sans-serif" font-weight="700" font-size="11" fill="#ffffff" text-anchor="middle">Start To Achieve</text>
+</svg>
